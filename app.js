@@ -205,6 +205,29 @@ document.getElementById("cityToggle").addEventListener("click", () => {
   const phone = document.getElementById("headerPhone");
   phone.href = `tel:${cities[next].tel}`;
   phone.querySelector("strong").textContent = cities[next].phone;
+  document.querySelectorAll(".js-global-phone").forEach((el) => {
+    el.href = `tel:${cities[next].tel}`;
+    el.textContent = cities[next].phone;
+  });
+});
+
+document.querySelectorAll('.feedback__form input[name="phone"]').forEach((input) => {
+  input.addEventListener("input", () => {
+    let digits = input.value.replace(/\D/g, "");
+    if (digits.startsWith("8")) digits = `7${digits.slice(1)}`;
+    if (digits && !digits.startsWith("7")) digits = `7${digits}`;
+    digits = digits.slice(0, 11);
+    if (!digits) {
+      input.value = "";
+      return;
+    }
+    let out = "+7";
+    if (digits.length > 1) out += ` (${digits.slice(1, 4)}`;
+    if (digits.length >= 4) out += `) ${digits.slice(4, 7)}`;
+    if (digits.length >= 7) out += `-${digits.slice(7, 9)}`;
+    if (digits.length >= 9) out += `-${digits.slice(9, 11)}`;
+    input.value = out;
+  });
 });
 
 const PRICE_HISTORY = [

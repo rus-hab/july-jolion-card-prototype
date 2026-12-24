@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..800&family=Wix+Madefor+Text:wght@400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <header class="header">
@@ -558,11 +558,98 @@
         </a>
       </div>
     </section>
+
+    <section class="feedback wrapper">
+      <div class="feedback__wrapper">
+        <picture>
+          <source srcset="assets/feedback.webp" type="image/webp">
+          <img class="feedback__image" src="assets/feedback.png" alt="" width="1528" height="898" loading="lazy" decoding="async">
+        </picture>
+        <div class="feedback__bottom">
+          <h3 class="feedback__bottom-title">Перезвоним и ответим на ваши вопросы</h3>
+          <form class="feedback__form" data-form="feedback">
+            <div class="form-group --light">
+              <div class="form-group__field">
+                <input class="form-group__input" name="name" placeholder="Имя" required>
+              </div>
+            </div>
+            <div class="form-group --light">
+              <div class="form-group__field">
+                <input class="form-group__input" name="phone" type="tel" placeholder="Телефон" required>
+              </div>
+            </div>
+            <div class="feedback__form-agreement">
+              <button type="submit" class="button">Отправить</button>
+              <div class="form-agreement --color-alt">
+                <label class="form-agreement__label">
+                  <input type="checkbox" name="agreement" class="form-agreement__input" required>
+                  <div class="form-agreement__fake-input"></div>
+                  <p>
+                    Я даю согласие на <a href="https://july.ru/upload/policy/Согласие_на_обработку_ПД.docx" target="_blank">обработку персональных данных</a>, <a href="https://july.ru/upload/policy/Согласие_на_распространение_ПД_третьим_лицам.docx" target="_blank">предоставление (передачу) персональных данных третьим лицам</a> и на <a href="https://july.ru/upload/policy/Согласие_на_рекламную_рассылку.docx" target="_blank">получение рекламной информации</a>; ознакомлен (-а) с <a href="https://july.ru/upload/policy/Политика_конфиденциальности.doc" target="_blank">Политикой конфиденциальности</a>
+                  </p>
+                </label>
+              </div>
+              <p class="success">Заявка принята. Менеджер свяжется с вами.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer wrapper">
-    <p>© 2026, «ИЮЛЬ авто»</p>
-    <p><a href="https://july.ru/upload/policy/accept_pd.docx">Политика конфиденциальности</a></p>
+    <div class="footer__container">
+      <div class="footer__top">
+        <img class="footer__top-img" src="assets/logo.svg" alt="logo">
+        <ul class="footer__top-list">
+          <div class="footer__top-list-nav">
+            <div class="footer__top-list-items">
+              <li class="footer__top-list-item --current"><a href="https://july.ru/cars/">Купить авто</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/sell/">Продать авто</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/actions/">Акции</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/car-service/">Сервис</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/kredit/">В кредит</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/about/">О компании</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/sell/prof/">ИЮЛЬ ПРОФ</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/korporativnym_klientam/">Корпоративным клиентам</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/vacancies/">Вакансии</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/programm/">Программа лояльности</a></li>
+              <li class="footer__top-list-item"><a href="https://july.ru/contacts/">Контакты</a></li>
+            </div>
+          </div>
+          <div class="footer__top-info-mobile">
+            <div class="footer__top-contacts">
+              <a href="tel:+73433021587" class="footer__top-phone js-global-phone">+7 (343) 302-15-87</a>
+              <p class="footer__top-email">in@julyauto.ru</p>
+            </div>
+            <div class="footer__top-socials">
+              <a href="tg://resolve?domain=julyauto"><img src="assets/telegram.svg" alt="telegram"></a>
+              <a href="https://vk.com/july_auto"><img src="assets/vk.svg" alt="vk"></a>
+            </div>
+          </div>
+        </ul>
+        <div class="footer__top-info">
+          <div class="footer__top-contacts">
+            <a href="tel:+73433021587" class="footer__top-phone js-global-phone">+7 (343) 302-15-87</a>
+            <p class="footer__top-email">in@julyauto.ru</p>
+          </div>
+          <div class="footer__top-socials">
+            <a href="tg://resolve?domain=julyauto"><img src="assets/telegram.svg" alt="telegram"></a>
+            <a href="https://vk.com/july_auto"><img src="assets/vk.svg" alt="vk"></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__bottom-info">
+          <p>© 2026, «ИЮЛЬ авто»</p>
+          <a href="https://july.ru/upload/policy/accept_pd.docx">Политика конфиденциальности</a>
+          <a href="https://july.ru/upload/policy/accept_pd.docx">Пользовательское соглашение</a>
+        </div>
+        <a href="https://roso.team/">
+          <img class="footer__bottom-img" src="assets/developer.svg" alt="copyright">
+        </a>
+      </div>
+    </div>
   </footer>
 
   <div class="sticky" id="stickyBar">
@@ -604,6 +691,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
